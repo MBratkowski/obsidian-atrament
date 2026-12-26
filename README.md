@@ -1,6 +1,6 @@
 # Atrament
 
-Atrament carries the "Minimum" design of [my blog](https://blog.mbratkowski.workers.dev) into
+Atrament carries the "Minimum" design of [my blog](https://blog.mateuszbratkowski.pl) into
 Obsidian: one typeface, black and white, and colour only where the blog has it, on post covers. The
 whole vault looks like the blog, and a draft in the editor reads like the published post. The name is
 Polish for ink, the text colour of the palette.
